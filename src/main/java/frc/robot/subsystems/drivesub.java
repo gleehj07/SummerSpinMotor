@@ -16,9 +16,9 @@ public class drivesub extends SubsystemBase {
   private WPI_VictorSPX rightmaster = new WPI_VictorSPX(driveconstant.rightmain_id);
   private WPI_VictorSPX rightslave = new WPI_VictorSPX(driveconstant.rightfollower_id);
   public drivesub() {
-    leftslave.follow(leftmaster);
+   leftslave.follow(leftmaster);
     rightslave.follow(rightmaster);
-    leftmaster.setInverted(true);
+    // leftmaster.setInverted(true);
   }
 
   @Override
